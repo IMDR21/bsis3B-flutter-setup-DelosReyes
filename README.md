@@ -1,7 +1,6 @@
 <<<<<<< HEAD
 # bsis3B-flutter-setup-DelosReyes
 
-Personalized Question
 Business/service name: NCF Cafeteria
 City/municipality: Naga City
 
